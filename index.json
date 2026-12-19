@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "generated": "2026-12-19T12:30:00Z",
+  "sourceCommit": "fca4a3b0c716b7039fdba8556eb38d5a0e00304b",
+  "plugins": [
+    {
+      "id": "com.melodious.androidtv",
+      "name": "Android TV / Google TV",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "Android TV and Google TV control over LAN with mDNS discovery, pairing, and Wake-on-LAN.",
+      "size": 238601,
+      "sha256": "6e593b5ed069c24d217ac97ee5873715d69c51e4d5f4cb900e1e8795734b3e4d",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.androidtv-1.0.0/com.melodious.androidtv.mpk"
+    },
+    {
+      "id": "com.melodious.appletv",
+      "name": "Apple TV",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "Apple TV control over AirPlay and Media Remote Protocol with mDNS discovery and pairing.",
+      "size": 172239,
+      "sha256": "b6f01f4a6878e211a17c8595530c1814ba46d951f62904a0cf6f2e9f373009db",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.appletv-1.0.0/com.melodious.appletv.mpk"
+    },
+    {
+      "id": "com.melodious.denon",
+      "name": "Denon and Marantz",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "avr",
+        "heos"
+      ],
+      "description": "Denon and Marantz AV receivers and HEOS players over LAN with discovery, pairing, and Wake-on-LAN.",
+      "size": 120764,
+      "sha256": "b3c1abd2d1b4f354c502aaa2cd42f4b1c74cd293e262bb656dfcc90dd0e68ea3",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.denon-1.0.0/com.melodious.denon.mpk"
+    },
+    {
+      "id": "com.melodious.enigma2",
+      "name": "Enigma2 receiver",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "receiver",
+        "keyboard"
+      ],
+      "description": "Enigma2 receivers over OpenWebif HTTP/HTTPS with discovery, pairing, and keyboard support.",
+      "size": 207451,
+      "sha256": "91a740b0d3040fc2b82adfb2d8cfea73e5601b687baeba491e0ece5be7d30517",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.enigma2-1.0.0/com.melodious.enigma2.mpk"
+    },
+    {
+      "id": "com.melodious.firetv",
+      "name": "Amazon Fire TV",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "Amazon Fire TV control over LAN with discovery, pairing, and Wake-on-LAN.",
+      "size": 117511,
+      "sha256": "d1545c70800a09780ddcb808f6fbc71eb443224a6382751b1cc489f41e3c2790",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.firetv-1.0.0/com.melodious.firetv.mpk"
+    },
+    {
+      "id": "com.melodious.http",
+      "name": "Generic HTTP",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 2,
+        "maxMinor": 2
+      },
+      "deviceTypes": [
+        "httpdevice"
+      ],
+      "description": "Generic private-LAN HTTP devices with discrete power and up to 30 custom commands.",
+      "size": 85975,
+      "sha256": "2a1f15046f58c3a6df2e39d7710e9109bbb5e4f01f03baf2096fd46ca06281ec",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.http-1.0.0/com.melodious.http.mpk"
+    },
+    {
+      "id": "com.melodious.roku",
+      "name": "Roku",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "Roku TV and streaming player control over ECP with discovery, pairing, and Wake-on-LAN.",
+      "size": 96039,
+      "sha256": "2f4b56e31495fff53f30c532140a1aa4d355a3f42ca23794cc19a021f31715ca",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.roku-1.0.0/com.melodious.roku.mpk"
+    },
+    {
+      "id": "com.melodious.samsung",
+      "name": "Samsung Tizen TV",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "Samsung Tizen TV control over LAN with pairing and Wake-on-LAN.",
+      "size": 238999,
+      "sha256": "5d71f6bd88fad9c5694880392bceaaafeda834cac15742523b79750033e6d085",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.samsung-1.0.0/com.melodious.samsung.mpk"
+    },
+    {
+      "id": "com.melodious.sonos",
+      "name": "Sonos",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "speaker"
+      ],
+      "description": "Sonos speaker control over UPnP with SSDP discovery and pairing.",
+      "size": 109575,
+      "sha256": "bdbd90d89a894e209848572eba728207df4ac851c1c16c7189a1866a8e601515",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.sonos-1.0.0/com.melodious.sonos.mpk"
+    },
+    {
+      "id": "com.melodious.sony",
+      "name": "Sony Bravia TV",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "Sony Bravia TV control over LAN with discovery, pairing, and Wake-on-LAN.",
+      "size": 104307,
+      "sha256": "7e45773c14e550b0848b866cde4dcb3b0c5f8ae652f4113bcf22a9aabcdba283",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.sony-1.0.0/com.melodious.sony.mpk"
+    },
+    {
+      "id": "com.melodious.webos",
+      "name": "LG webOS TV",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "tv"
+      ],
+      "description": "LG webOS TV control over SSAP with pairing and Wake-on-LAN.",
+      "size": 197580,
+      "sha256": "0729039ffbd3ef31e7543ced18e327ce079768b67c42efa30110ab3754a1c6d3",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.webos-1.0.0/com.melodious.webos.mpk"
+    },
+    {
+      "id": "com.melodious.wii",
+      "name": "Nintendo Wii",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "wii"
+      ],
+      "description": "Nintendo Wii power control over Bluetooth.",
+      "size": 97153,
+      "sha256": "55f1ed501be61ca3f598dc35a69fa3742f84cb1ab00396ff59d2fa872d981781",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.wii-1.0.0/com.melodious.wii.mpk"
+    },
+    {
+      "id": "com.melodious.xbox",
+      "name": "Xbox",
+      "publisher": "Melodious",
+      "version": "1.0.0",
+      "minHubVersion": "3.0.0",
+      "kernels": [
+        "6.18"
+      ],
+      "arch": "mips-linux-musleabi",
+      "protocol": {
+        "major": 1,
+        "minMinor": 1,
+        "maxMinor": 1
+      },
+      "deviceTypes": [
+        "console"
+      ],
+      "description": "Xbox wake and status over LAN with discovery and pairing.",
+      "size": 72671,
+      "sha256": "0ae2aa9fd970c62eb7c85c3f676d6ccd65932e14cdf70c037c859aa73298a5be",
+      "url": "https://github.com/schlambos/melodious-plugins/releases/download/com.melodious.xbox-1.0.0/com.melodious.xbox.mpk"
+    }
+  ]
+}

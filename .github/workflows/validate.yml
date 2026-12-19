@@ -1,0 +1,50 @@
+name: Validate plugin index
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Check version regressions against previous index.json
+        id: prev
+        run: |
+          if git rev-parse --verify HEAD~1 >/dev/null 2>&1 && git cat-file -e HEAD~1:index.json 2>/dev/null; then
+            git show HEAD~1:index.json > /tmp/prev-index.json
+            echo "arg=--prev-index /tmp/prev-index.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "arg=" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate index.json and plugin directories
+        run: python3 tools/validate.py ${{ steps.prev.outputs.arg }}
+      - name: Verify published release assets match index.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/mpk-assets
+          python3 - <<'PY'
+          import json, subprocess, urllib.parse
+          from pathlib import Path
+          index = json.loads(Path("index.json").read_text(encoding="utf-8"))
+          for entry in index["plugins"]:
+              pid = entry["id"]
+              tag = f"{pid}-{entry['version']}"
+              asset = f"{pid}.mpk"
+              subprocess.check_call([
+                  "gh", "release", "download", tag,
+                  "--pattern", asset,
+                  "--dir", "/tmp/mpk-assets",
+                  "--clobber",
+              ])
+          PY
+          python3 tools/validate.py --assets /tmp/mpk-assets ${{ steps.prev.outputs.arg }}
